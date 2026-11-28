@@ -19,6 +19,11 @@
 - name: Open Cosmos
   ats: teamtailor
   domain: careers.open-cosmos.com
+- name: Thales
+  ats: workday
+  tenant: thales
+  dc: wd3
+  site: Careers
 - name: Turner & Townsend
   ats: smartrecruiters
   token: TurnerTownsend
