@@ -16,6 +16,11 @@
 - name: Graphcore
   ats: greenhouse
   token: graphcore
+- name: Intel
+  ats: workday
+  tenant: intel
+  dc: wd1
+  site: External
 - name: Open Cosmos
   ats: teamtailor
   domain: careers.open-cosmos.com
