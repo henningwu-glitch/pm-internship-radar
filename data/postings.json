@@ -9,7 +9,7 @@
     "posted_at": 1548784293349,
     "department": "Design",
     "first_seen_at": "2026-09-06T04:45:02Z",
-    "last_seen_at": "2026-12-05T15:22:10Z"
+    "last_seen_at": "2026-12-06T03:08:15Z"
   },
   {
     "source_id": "744000155271954",
@@ -105,7 +105,7 @@
     "posted_at": "2026-11-17T04:19:41-05:00",
     "department": "10200 - Engineering R&D",
     "first_seen_at": "2026-11-17T15:44:02Z",
-    "last_seen_at": "2026-12-05T15:22:10Z"
+    "last_seen_at": "2026-12-06T03:08:15Z"
   },
   {
     "source_id": "8207611003",
@@ -117,7 +117,7 @@
     "posted_at": "2026-11-20T14:24:33-05:00",
     "department": "Corporate",
     "first_seen_at": "2026-11-21T03:07:03Z",
-    "last_seen_at": "2026-12-05T15:22:10Z"
+    "last_seen_at": "2026-12-06T03:08:15Z"
   },
   {
     "source_id": "744000164273439",
@@ -129,6 +129,6 @@
     "posted_at": "2026-11-30T10:59:24.504Z",
     "department": null,
     "first_seen_at": "2026-11-30T18:39:03Z",
-    "last_seen_at": "2026-12-05T15:22:10Z"
+    "last_seen_at": "2026-12-06T03:08:15Z"
   }
 ]
