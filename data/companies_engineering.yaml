@@ -1,8 +1,3 @@
-- name: 3M
-  ats: workday
-  tenant: 3m
-  dc: wd1
-  site: Search
 - name: AFRY
   ats: smartrecruiters
   token: AFRY
@@ -12,20 +7,12 @@
 - name: Bosch
   ats: smartrecruiters
   token: BoschGroup
-- name: Cirrus Logic
-  ats: greenhouse
-  token: cirruslogic
 - name: Crux Product Design
   ats: teamtailor
   domain: cruxproductdesign.teamtailor.com
 - name: Graphcore
   ats: greenhouse
   token: graphcore
-- name: Intel
-  ats: workday
-  tenant: intel
-  dc: wd1
-  site: External
 - name: Open Cosmos
   ats: teamtailor
   domain: careers.open-cosmos.com
