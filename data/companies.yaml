@@ -45,11 +45,6 @@
 - name: Astro Mechanica
   ats: ashby
   token: astro-mechanica
-- name: AtkinsRéalis
-  ats: workday
-  tenant: slihrms
-  dc: wd3
-  site: careers
 - name: Atoms
   ats: greenhouse
   token: cssmerge
@@ -115,11 +110,6 @@
 - name: CesiumAstro
   ats: lever
   token: CesiumAstro
-- name: Chatham Financial
-  ats: workday
-  tenant: chathamfinancial
-  dc: wd501
-  site: ChathamFinancial
 - name: Chime
   ats: greenhouse
   token: chime
@@ -185,20 +175,21 @@
 - name: Echodyne
   ats: greenhouse
   token: echodyneinternships
+- name: Ekimetrics
+  ats: lever
+  token: ekimetrics
 - name: Elk Valley Resources
   ats: lever
   token: evr
 - name: Emerson Collective
   ats: lever
   token: emersoncollective
+- name: Empire State Realty Trust
+  ats: lever
+  token: esrtreit
 - name: Enova
   ats: greenhouse
   token: enova
-- name: Entegris
-  ats: workday
-  tenant: entegris
-  dc: wd1
-  site: entegriscareers
 - name: EP Wealth Advisors
   ats: lever
   token: epwealth
@@ -228,16 +219,6 @@
 - name: Figure
   ats: greenhouse
   token: figureai
-- name: Firefly Aerospace
-  ats: workday
-  tenant: fireflyspace
-  dc: wd115
-  site: firefly
-- name: First Financial Bank
-  ats: workday
-  tenant: bankatfirst
-  dc: wd1
-  site: ffb
 - name: First Resonance
   ats: ashby
   token: first-resonance
@@ -250,6 +231,11 @@
 - name: Galaxy
   ats: greenhouse
   token: galaxydigitalservices
+- name: General Dynamics Information Technology
+  ats: workday
+  tenant: gdit
+  dc: wd5
+  site: gdit_earlytalent
 - name: Genius Sports
   ats: greenhouse
   token: geniussports
@@ -325,6 +311,16 @@
 - name: Jomboy Media
   ats: greenhouse
   token: jomboymedia
+- name: KLA
+  ats: workday
+  tenant: kla
+  dc: wd1
+  site: UR
+- name: KLA
+  ats: workday
+  tenant: kla
+  dc: wd1
+  site: Search
 - name: Klick
   ats: smartrecruiters
   token: Klick1
@@ -340,11 +336,6 @@
 - name: Lightmatter
   ats: greenhouse
   token: lightmatter
-- name: Lilly USA
-  ats: workday
-  tenant: lilly
-  dc: wd115
-  site: cmp
 - name: Linear
   ats: ashby
   token: linear
@@ -362,16 +353,6 @@
 - name: Major League Baseball
   ats: greenhouse
   token: clevelandguardiansbops
-- name: Marmon Holdings
-  ats: workday
-  tenant: marmon
-  dc: wd501
-  site: Marmon_Internships
-- name: Marmon Holdings
-  ats: workday
-  tenant: marmon
-  dc: wd501
-  site: Marmon_Careers
 - name: Menasha
   ats: workday
   tenant: menasha
@@ -401,11 +382,6 @@
 - name: National Life
   ats: greenhouse
   token: nationallifeinsurancecompany
-- name: NCR Atleos
-  ats: workday
-  tenant: ncratleos
-  dc: wd1
-  site: ext_non_usalteos
 - name: Netic
   ats: ashby
   token: netic
@@ -465,9 +441,6 @@
 - name: Pinterest
   ats: greenhouse
   token: pinterest
-- name: Pivotal Aero
-  ats: lever
-  token: pivotal
 - name: Planet Labs
   ats: greenhouse
   token: planetlabs
@@ -480,6 +453,16 @@
 - name: Preference Model
   ats: ashby
   token: Preference-Model
+- name: PricewaterhouseCoopers (PwC)
+  ats: workday
+  tenant: pwc
+  dc: wd3
+  site: Global_Campus_Careers
+- name: Proofpoint
+  ats: workday
+  tenant: proofpoint
+  dc: wd5
+  site: proofpointcareers
 - name: Qube Research & Technologies
   ats: greenhouse
   token: quberesearchandtechnologies
@@ -513,11 +496,6 @@
 - name: Resultant
   ats: smartrecruiters
   token: Resultant
-- name: Revelyst
-  ats: workday
-  tenant: revelyst
-  dc: wd1
-  site: EXTERNAL_REVELYST
 - name: Rivet Industries
   ats: ashby
   token: rivet
@@ -536,11 +514,6 @@
 - name: Rocket Lab Corporation
   ats: greenhouse
   token: rocketlab
-- name: Ryan
-  ats: workday
-  tenant: ryan
-  dc: wd1
-  site: RyanCareers
 - name: Salesforce
   ats: workday
   tenant: salesforce
@@ -756,14 +729,12 @@
   tenant: velco
   dc: wd12
   site: VELCO
+- name: Veolia
+  ats: smartrecruiters
+  token: Veolia
 - name: Vercel
   ats: greenhouse
   token: vercel
-- name: Vertex Pharmaceuticals
-  ats: workday
-  tenant: vrtx
-  dc: wd501
-  site: vertex_careers
 - name: Vertex Pharmaceuticals
   ats: workday
   tenant: vrtx
