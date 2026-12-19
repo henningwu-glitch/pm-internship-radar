@@ -24,11 +24,6 @@
 - name: Ambiq
   ats: greenhouse
   token: ambiqmicroinc
-- name: American Family Insurance Group
-  ats: workday
-  tenant: amfam
-  dc: wd1
-  site: AmFamGroupInternCareers
 - name: Anduril
   ats: greenhouse
   token: andurilindustries
@@ -41,11 +36,6 @@
 - name: Apex Clean Energy
   ats: smartrecruiters
   token: ApexCleanEnergy
-- name: Applied Materials
-  ats: workday
-  tenant: amat
-  dc: wd1
-  site: External
 - name: Asana
   ats: greenhouse
   token: asana
@@ -70,14 +60,14 @@
 - name: Austin Sensing Company
   ats: ashby
   token: austinsensing
-- name: Badger Meter
-  ats: workday
-  tenant: badgermeter
-  dc: wd5
-  site: US_CareerSite
 - name: Bandwidth
   ats: greenhouse
   token: bandwidth
+- name: Barr
+  ats: workday
+  tenant: barr
+  dc: wd1
+  site: barrcareers
 - name: Basecamp Research
   ats: ashby
   token: basecamp-research
@@ -122,19 +112,9 @@
   tenant: cmu
   dc: wd115
   site: SEI
-- name: Chatham Financial
-  ats: workday
-  tenant: chathamfinancial
-  dc: wd501
-  site: ChathamFinancial
 - name: Chime
   ats: greenhouse
   token: chime
-- name: Ciena
-  ats: workday
-  tenant: ciena
-  dc: wd5
-  site: Careers
 - name: Cloudflare
   ats: greenhouse
   token: cloudflare
@@ -147,11 +127,6 @@
 - name: Commonwealth Fusion Systems
   ats: lever
   token: cfsenergy
-- name: Conning
-  ats: workday
-  tenant: conning
-  dc: wd503
-  site: conningcareers
 - name: Crusoe
   ats: ashby
   token: crusoe
@@ -244,11 +219,6 @@
 - name: Figure
   ats: greenhouse
   token: figureai
-- name: Firefly Aerospace
-  ats: workday
-  tenant: fireflyspace
-  dc: wd115
-  site: firefly
 - name: First Resonance
   ats: ashby
   token: first-resonance
@@ -291,6 +261,11 @@
 - name: Hive Financial Systems
   ats: greenhouse
   token: hivefinancialsystems
+- name: HNTB
+  ats: workday
+  tenant: hntb
+  dc: wd5
+  site: hntb_careers
 - name: Horizon3.ai
   ats: ashby
   token: horizon3ai
@@ -324,9 +299,6 @@
 - name: Intuitive Surgical
   ats: smartrecruiters
   token: Intuitive
-- name: ISO New England
-  ats: greenhouse
-  token: studentinternships
 - name: Jomboy Media
   ats: greenhouse
   token: jomboymedia
@@ -345,41 +317,26 @@
 - name: Lawrence Livermore National Laboratory (LLNL)
   ats: smartrecruiters
   token: LLNL
-- name: Learfield
-  ats: workday
-  tenant: learfield
-  dc: wd5
-  site: Learfield
 - name: Lightmatter
   ats: greenhouse
   token: lightmatter
+- name: Lilly USA
+  ats: workday
+  tenant: lilly
+  dc: wd115
+  site: cmp
 - name: Linear
   ats: ashby
   token: linear
 - name: LinkedIn
   ats: smartrecruiters
   token: LinkedIn3
-- name: Live Nation Entertainment
-  ats: workday
-  tenant: livenation
-  dc: wd503
-  site: LNExternalSite
 - name: Lyft
   ats: greenhouse
   token: lyft
 - name: Major League Baseball
   ats: greenhouse
   token: clevelandguardiansbops
-- name: Marmon Holdings
-  ats: workday
-  tenant: marmon
-  dc: wd501
-  site: Marmon_Internships
-- name: Marmon Holdings
-  ats: workday
-  tenant: marmon
-  dc: wd501
-  site: Marmon_Careers
 - name: Menasha
   ats: workday
   tenant: menasha
@@ -565,11 +522,6 @@
 - name: Shield AI
   ats: ashby
   token: shield
-- name: SIDEARM Sports
-  ats: workday
-  tenant: learfield
-  dc: wd5
-  site: SIDEARM
 - name: Silna Health
   ats: ashby
   token: silnahealth.com
@@ -627,9 +579,6 @@
   tenant: swib
   dc: wd12
   site: ext
-- name: Steel
-  ats: ashby
-  token: steel
 - name: Strada Education Foundation
   ats: lever
   token: stradaeducation
@@ -642,11 +591,6 @@
 - name: Sygaldry Technologies
   ats: ashby
   token: sygaldry-technologies
-- name: Symbotic
-  ats: workday
-  tenant: symbotic
-  dc: wd504
-  site: Symbotic
 - name: Syntax
   ats: lever
   token: syntax
@@ -709,9 +653,6 @@
 - name: Tinder
   ats: lever
   token: matchgroup
-- name: Toyota Research Institute
-  ats: lever
-  token: tri
 - name: TP-ICAP
   ats: workday
   tenant: tp
