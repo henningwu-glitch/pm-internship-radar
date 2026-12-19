@@ -33,12 +33,20 @@
 - name: Apex
   ats: ashby
   token: apex-technology-inc
+- name: Apex Clean Energy
+  ats: smartrecruiters
+  token: ApexCleanEnergy
 - name: Asana
   ats: greenhouse
   token: asana
 - name: ASOS
   ats: smartrecruiters
   token: ASOS
+- name: Assurant
+  ats: workday
+  tenant: assurant
+  dc: wd1
+  site: External_Limited_Posting
 - name: Astranis
   ats: greenhouse
   token: astranis
@@ -78,22 +86,37 @@
 - name: Block
   ats: greenhouse
   token: block
+- name: Bloom Energy
+  ats: workday
+  tenant: bloomenergy
+  dc: wd1
+  site: bloomenergycareers
+- name: Bose
+  ats: workday
+  tenant: boseallaboutme
+  dc: wd503
+  site: Bose_Careers
 - name: Boson Ai
   ats: lever
   token: bosonai
 - name: Brex
   ats: greenhouse
   token: brex
+- name: CACI
+  ats: workday
+  tenant: caci
+  dc: wd1
+  site: external
 - name: Capital One
   ats: workday
   tenant: capitalone
   dc: wd12
   site: Capital_One
-- name: Carnegie Mellon University
+- name: Cencora
   ats: workday
-  tenant: cmu
-  dc: wd115
-  site: SEI
+  tenant: myhrabc
+  dc: wd5
+  site: Global
 - name: Chime
   ats: greenhouse
   token: chime
@@ -124,6 +147,9 @@
 - name: Deliveroo
   ats: greenhouse
   token: deliveroo
+- name: DensityAI
+  ats: greenhouse
+  token: densityai
 - name: Diamond Foundry
   ats: lever
   token: diamondfoundry
@@ -198,11 +224,6 @@
 - name: Figure
   ats: greenhouse
   token: figureai
-- name: Firefly Aerospace
-  ats: workday
-  tenant: fireflyspace
-  dc: wd115
-  site: firefly
 - name: First Resonance
   ats: ashby
   token: first-resonance
@@ -215,6 +236,11 @@
 - name: Galaxy
   ats: greenhouse
   token: galaxydigitalservices
+- name: GE Vernova
+  ats: workday
+  tenant: gevernova
+  dc: wd5
+  site: only_confidential_executive_recruiting
 - name: Genius Sports
   ats: greenhouse
   token: geniussports
@@ -245,16 +271,6 @@
 - name: Hive Financial Systems
   ats: greenhouse
   token: hivefinancialsystems
-- name: HNTB
-  ats: workday
-  tenant: hntb
-  dc: wd5
-  site: hntb_university_careers
-- name: HNTB
-  ats: workday
-  tenant: hntb
-  dc: wd5
-  site: hntb_careers
 - name: Horizon3.ai
   ats: ashby
   token: horizon3ai
@@ -264,6 +280,9 @@
 - name: HUD
   ats: ashby
   token: hud
+- name: Hudson Pacific Properties
+  ats: ashby
+  token: hudson-pacific-properties
 - name: Humble Robotics
   ats: lever
   token: humble-robotics
@@ -288,25 +307,20 @@
 - name: Intuitive Surgical
   ats: smartrecruiters
   token: Intuitive
-- name: Inversion Space
-  ats: greenhouse
-  token: inversionspace
 - name: ISO New England
   ats: greenhouse
   token: studentinternships
-- name: Jabil
+- name: Johnson Controls
   ats: workday
-  tenant: jabil
+  tenant: jci
   dc: wd5
-  site: Jabil_Careers
+  site: JCI
 - name: Jomboy Media
   ats: greenhouse
   token: jomboymedia
-- name: Jones Lang LaSalle
-  ats: workday
-  tenant: jll
-  dc: wd1
-  site: jllcareers
+- name: Kira Learning
+  ats: ashby
+  token: kira
 - name: Klick
   ats: smartrecruiters
   token: Klick1
@@ -322,38 +336,28 @@
 - name: Lightmatter
   ats: greenhouse
   token: lightmatter
-- name: Lilly USA
-  ats: workday
-  tenant: lilly
-  dc: wd115
-  site: cmp
 - name: Linear
   ats: ashby
   token: linear
 - name: LinkedIn
   ats: smartrecruiters
   token: LinkedIn3
+- name: Live Nation Entertainment
+  ats: workday
+  tenant: livenation
+  dc: wd503
+  site: LNExternalSite
 - name: Lyft
   ats: greenhouse
   token: lyft
-- name: M&T Bank
-  ats: workday
-  tenant: mtb
-  dc: wd5
-  site: Campus
 - name: Major League Baseball
   ats: greenhouse
   token: clevelandguardiansbops
-- name: Marmon Holdings
+- name: Martin Marietta
   ats: workday
-  tenant: marmon
-  dc: wd501
-  site: Marmon_Internships
-- name: Marmon Holdings
-  ats: workday
-  tenant: marmon
-  dc: wd501
-  site: Marmon_Careers
+  tenant: martinmarietta
+  dc: wd5
+  site: Martin_Marietta_Careers
 - name: Menasha
   ats: workday
   tenant: menasha
@@ -368,6 +372,9 @@
 - name: Metamorphic
   ats: ashby
   token: metamorphic
+- name: Mirego
+  ats: lever
+  token: mirego
 - name: Moloco
   ats: greenhouse
   token: moloco
@@ -418,6 +425,9 @@
 - name: OpenSesame
   ats: greenhouse
   token: opensesame
+- name: Palantir Technologies
+  ats: lever
+  token: palantir
 - name: Parallel Wireless
   ats: lever
   token: parallelwireless
@@ -530,11 +540,6 @@
 - name: Scout AI
   ats: ashby
   token: scout-ai
-- name: Servco
-  ats: workday
-  tenant: servco
-  dc: wd5
-  site: Servco_Careers
 - name: Seven Research
   ats: greenhouse
   token: sevenresearch
@@ -568,9 +573,6 @@
 - name: SoFi
   ats: greenhouse
   token: sofi
-- name: Sonatype
-  ats: lever
-  token: sonatype
 - name: Space Kinetic
   ats: greenhouse
   token: spacekinetic
@@ -619,11 +621,6 @@
 - name: Sygaldry Technologies
   ats: ashby
   token: sygaldry-technologies
-- name: Symbotic
-  ats: workday
-  tenant: symbotic
-  dc: wd504
-  site: Symbotic
 - name: Syntax
   ats: lever
   token: syntax
@@ -675,15 +672,17 @@
 - name: The Wonderful Company
   ats: smartrecruiters
   token: TheWonderfulCompany
+- name: Thornton Tomasetti
+  ats: workday
+  tenant: tt
+  dc: wd503
+  site: thorntontomasetti
 - name: Tide
   ats: greenhouse
   token: tide
 - name: Tinder
   ats: lever
   token: matchgroup
-- name: Toyota Research Institute
-  ats: lever
-  token: tri
 - name: TP-ICAP
   ats: workday
   tenant: tp
@@ -692,17 +691,17 @@
 - name: Trainline
   ats: ashby
   token: trainline
-- name: TransUnion
-  ats: workday
-  tenant: transunion
-  dc: wd5
-  site: TransUnion
 - name: Trustpilot
   ats: greenhouse
   token: trustpilot
 - name: Twilio
   ats: greenhouse
   token: twilio
+- name: Underwriters Laboratories
+  ats: workday
+  tenant: ulse
+  dc: wd5
+  site: ulricareers
 - name: Upscale AI
   ats: lever
   token: upscale-ai
@@ -735,11 +734,6 @@
 - name: Wabash Valley Power Alliance
   ats: smartrecruiters
   token: WabashValleyPowerAlliance
-- name: Walmart
-  ats: workday
-  tenant: walmart
-  dc: wd504
-  site: WalmartExternal
 - name: Wayve
   ats: ashby
   token: wayve
@@ -761,6 +755,11 @@
 - name: Woolpert
   ats: greenhouse
   token: woolpert
+- name: Workday
+  ats: workday
+  tenant: workday
+  dc: wd5
+  site: Workday_Early_Career
 - name: Xometry
   ats: greenhouse
   token: xometry
