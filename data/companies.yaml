@@ -24,6 +24,11 @@
 - name: Ambiq
   ats: greenhouse
   token: ambiqmicroinc
+- name: American Family Insurance Group
+  ats: workday
+  tenant: amfam
+  dc: wd1
+  site: AmFamGroupInternCareers
 - name: Anduril
   ats: greenhouse
   token: andurilindustries
@@ -45,6 +50,11 @@
 - name: Astranis
   ats: greenhouse
   token: astranis
+- name: AstraZeneca
+  ats: workday
+  tenant: astrazeneca
+  dc: wd3
+  site: Careers
 - name: Astro Mechanica
   ats: ashby
   token: astro-mechanica
@@ -63,11 +73,6 @@
 - name: Bandwidth
   ats: greenhouse
   token: bandwidth
-- name: Barr
-  ats: workday
-  tenant: barr
-  dc: wd1
-  site: barrcareers
 - name: Basecamp Research
   ats: ashby
   token: basecamp-research
@@ -107,11 +112,11 @@
   tenant: cmu
   dc: wd115
   site: cmu
-- name: Carnegie Mellon University
+- name: Chatham Financial
   ats: workday
-  tenant: cmu
-  dc: wd115
-  site: SEI
+  tenant: chathamfinancial
+  dc: wd501
+  site: ChathamFinancial
 - name: Chime
   ats: greenhouse
   token: chime
@@ -127,6 +132,11 @@
 - name: Commonwealth Fusion Systems
   ats: lever
   token: cfsenergy
+- name: Conning
+  ats: workday
+  tenant: conning
+  dc: wd503
+  site: conningcareers
 - name: Crusoe
   ats: ashby
   token: crusoe
@@ -219,6 +229,11 @@
 - name: Figure
   ats: greenhouse
   token: figureai
+- name: Firefly Aerospace
+  ats: workday
+  tenant: fireflyspace
+  dc: wd115
+  site: firefly
 - name: First Resonance
   ats: ashby
   token: first-resonance
@@ -231,6 +246,11 @@
 - name: Galaxy
   ats: greenhouse
   token: galaxydigitalservices
+- name: General Dynamics Information Technology
+  ats: workday
+  tenant: gdit
+  dc: wd5
+  site: gdit_earlytalent
 - name: Genius Sports
   ats: greenhouse
   token: geniussports
@@ -261,11 +281,6 @@
 - name: Hive Financial Systems
   ats: greenhouse
   token: hivefinancialsystems
-- name: HNTB
-  ats: workday
-  tenant: hntb
-  dc: wd5
-  site: hntb_careers
 - name: Horizon3.ai
   ats: ashby
   token: horizon3ai
@@ -305,6 +320,16 @@
 - name: Kira Learning
   ats: ashby
   token: kira
+- name: KLA
+  ats: workday
+  tenant: kla
+  dc: wd1
+  site: UR
+- name: KLA
+  ats: workday
+  tenant: kla
+  dc: wd1
+  site: Search
 - name: Klick
   ats: smartrecruiters
   token: Klick1
@@ -320,23 +345,33 @@
 - name: Lightmatter
   ats: greenhouse
   token: lightmatter
-- name: Lilly USA
-  ats: workday
-  tenant: lilly
-  dc: wd115
-  site: cmp
 - name: Linear
   ats: ashby
   token: linear
 - name: LinkedIn
   ats: smartrecruiters
   token: LinkedIn3
+- name: Live Nation Entertainment
+  ats: workday
+  tenant: livenation
+  dc: wd503
+  site: LNExternalSite
 - name: Lyft
   ats: greenhouse
   token: lyft
 - name: Major League Baseball
   ats: greenhouse
   token: clevelandguardiansbops
+- name: Marmon Holdings
+  ats: workday
+  tenant: marmon
+  dc: wd501
+  site: Marmon_Internships
+- name: Marmon Holdings
+  ats: workday
+  tenant: marmon
+  dc: wd501
+  site: Marmon_Careers
 - name: Menasha
   ats: workday
   tenant: menasha
@@ -348,9 +383,6 @@
 - name: Metalenz
   ats: ashby
   token: metalenz
-- name: Metamorphic
-  ats: ashby
-  token: metamorphic
 - name: Mirego
   ats: lever
   token: mirego
@@ -491,6 +523,11 @@
 - name: Rocket Lab Corporation
   ats: greenhouse
   token: rocketlab
+- name: RTX
+  ats: workday
+  tenant: globalhr
+  dc: wd5
+  site: rec_rtx_ext_gateway
 - name: Salesforce
   ats: workday
   tenant: salesforce
@@ -591,6 +628,11 @@
 - name: Sygaldry Technologies
   ats: ashby
   token: sygaldry-technologies
+- name: Symbotic
+  ats: workday
+  tenant: symbotic
+  dc: wd504
+  site: Symbotic
 - name: Syntax
   ats: lever
   token: syntax
@@ -653,6 +695,9 @@
 - name: Tinder
   ats: lever
   token: matchgroup
+- name: Toyota Research Institute
+  ats: lever
+  token: tri
 - name: TP-ICAP
   ats: workday
   tenant: tp
