@@ -1,11 +1,24 @@
+- name: 3M
+  ats: workday
+  tenant: 3m
+  dc: wd1
+  site: Search
 - name: 7-Eleven
   ats: workday
   tenant: my7elevenhr
   dc: wd12
   site: Careers
+- name: ABB
+  ats: workday
+  tenant: abb
+  dc: wd3
+  site: external_career_page
 - name: AbbVie
   ats: smartrecruiters
   token: AbbVie
+- name: Abridge
+  ats: ashby
+  token: abridge
 - name: AccuWeather
   ats: greenhouse
   token: accuweather
@@ -39,6 +52,11 @@
 - name: Apex Clean Energy
   ats: smartrecruiters
   token: ApexCleanEnergy
+- name: Arrowstreet Capital
+  ats: workday
+  tenant: arrowstreetcapital
+  dc: wd5
+  site: Campus_Careers
 - name: Asana
   ats: greenhouse
   token: asana
@@ -57,9 +75,19 @@
 - name: Atoms
   ats: greenhouse
   token: atoms
+- name: Avis Budget Group
+  ats: workday
+  tenant: avisbudget
+  dc: wd1
+  site: abg_careers
 - name: Bandwidth
   ats: greenhouse
   token: bandwidth
+- name: Barr
+  ats: workday
+  tenant: barr
+  dc: wd1
+  site: barrcareers
 - name: Basecamp Research
   ats: ashby
   token: basecamp-research
@@ -89,32 +117,27 @@
 - name: Brex
   ats: greenhouse
   token: brex
+- name: Bristol Myers Squibb
+  ats: workday
+  tenant: bristolmyerssquibb
+  dc: wd5
+  site: bms
 - name: Capital One
   ats: workday
   tenant: capitalone
   dc: wd12
   site: Capital_One
-- name: Carnegie Mellon University
-  ats: workday
-  tenant: cmu
-  dc: wd115
-  site: cmu
-- name: Carnegie Mellon University
-  ats: workday
-  tenant: cmu
-  dc: wd115
-  site: SEI
-- name: Chatham Financial
-  ats: workday
-  tenant: chathamfinancial
-  dc: wd501
-  site: ChathamFinancial
 - name: Chime
   ats: greenhouse
   token: chime
 - name: Cloudflare
   ats: greenhouse
   token: cloudflare
+- name: CME Group
+  ats: workday
+  tenant: cmegroup
+  dc: wd1
+  site: cme_careers
 - name: Coinbase
   ats: greenhouse
   token: coinbase
@@ -124,11 +147,21 @@
 - name: Commonwealth Fusion Systems
   ats: lever
   token: cfsenergy
+- name: Compassion International
+  ats: workday
+  tenant: compassion
+  dc: wd5
+  site: compassioncareers
 - name: Conning
   ats: workday
   tenant: conning
   dc: wd503
   site: conningcareers
+- name: Cooper Standard
+  ats: workday
+  tenant: cooperstandard
+  dc: wd1
+  site: CooperStandard
 - name: Crusoe
   ats: ashby
   token: crusoe
@@ -150,6 +183,9 @@
 - name: DensityAI
   ats: greenhouse
   token: densityai
+- name: Diamond Foundry
+  ats: lever
+  token: diamondfoundry
 - name: Discord
   ats: greenhouse
   token: discord
@@ -189,6 +225,9 @@
 - name: Empire State Realty Trust
   ats: lever
   token: esrtreit
+- name: Engelhart
+  ats: greenhouse
+  token: engelhart
 - name: Enova
   ats: greenhouse
   token: enova
@@ -209,6 +248,11 @@
 - name: Faire
   ats: greenhouse
   token: faire
+- name: Faith Technologies
+  ats: workday
+  tenant: faithtechnologies
+  dc: wd1
+  site: fti
 - name: Fanatics
   ats: greenhouse
   token: fanaticscollectibles
@@ -218,11 +262,6 @@
 - name: Figure
   ats: greenhouse
   token: figureai
-- name: Firefly Aerospace
-  ats: workday
-  tenant: fireflyspace
-  dc: wd115
-  site: firefly
 - name: First Resonance
   ats: ashby
   token: first-resonance
@@ -238,6 +277,16 @@
 - name: Garda Capital Partners
   ats: greenhouse
   token: gardacp
+- name: GE Vernova
+  ats: workday
+  tenant: gevernova
+  dc: wd5
+  site: vernova_externalsite
+- name: General Motors
+  ats: workday
+  tenant: generalmotors
+  dc: wd5
+  site: Careers_GM
 - name: Genius Sports
   ats: greenhouse
   token: geniussports
@@ -268,14 +317,19 @@
 - name: Henry Ford Health
   ats: smartrecruiters
   token: HenryFordHealth1
-- name: Hewlett Packard Enterprise
-  ats: workday
-  tenant: hpe
-  dc: wd5
-  site: jobsathpe
 - name: Hive Financial Systems
   ats: greenhouse
   token: hivefinancialsystems
+- name: HNTB
+  ats: workday
+  tenant: hntb
+  dc: wd5
+  site: hntb_university_careers
+- name: HNTB
+  ats: workday
+  tenant: hntb
+  dc: wd5
+  site: hntb_careers
 - name: Horizon3.ai
   ats: ashby
   token: horizon3ai
@@ -307,13 +361,31 @@
   ats: workday
   tenant: invesco
   dc: wd1
+  site: IVZ
+- name: Invesco
+  ats: workday
+  tenant: invesco
+  dc: wd1
   site: IVZearlycareers
 - name: Jomboy Media
   ats: greenhouse
   token: jomboymedia
+- name: Kepler Communications
+  ats: lever
+  token: kepler
 - name: Kira Learning
   ats: ashby
   token: kira
+- name: KLA
+  ats: workday
+  tenant: kla
+  dc: wd1
+  site: UR
+- name: KLA
+  ats: workday
+  tenant: kla
+  dc: wd1
+  site: Search
 - name: Klick
   ats: smartrecruiters
   token: Klick1
@@ -356,22 +428,27 @@
 - name: Major League Baseball
   ats: greenhouse
   token: clevelandguardiansbops
-- name: Marmon Holdings
+- name: Martin Marietta
   ats: workday
-  tenant: marmon
-  dc: wd501
-  site: Marmon_Internships
-- name: Marmon Holdings
-  ats: workday
-  tenant: marmon
-  dc: wd501
-  site: Marmon_Careers
+  tenant: martinmarietta
+  dc: wd5
+  site: Martin_Marietta_Careers
 - name: MerQube
   ats: greenhouse
   token: merqube
 - name: Metalenz
   ats: ashby
   token: metalenz
+- name: Michaels Stores
+  ats: workday
+  tenant: michaels
+  dc: wd5
+  site: external
+- name: MillerKnoll
+  ats: workday
+  tenant: millerknoll
+  dc: wd1
+  site: MillerKnoll
 - name: Mirego
   ats: lever
   token: mirego
@@ -384,12 +461,22 @@
 - name: Monzo
   ats: greenhouse
   token: monzo
+- name: Moog
+  ats: workday
+  tenant: moog
+  dc: wd5
+  site: moog_external_career_site
 - name: Muon Space
   ats: greenhouse
   token: muonspace
 - name: Netic
   ats: ashby
   token: netic
+- name: Neurocrine Biosciences
+  ats: workday
+  tenant: neurocrine
+  dc: wd5
+  site: Neurocrinecareers
 - name: Nex
   ats: greenhouse
   token: nex
@@ -407,11 +494,9 @@
 - name: Notion
   ats: ashby
   token: notion
-- name: NVIDIA
-  ats: workday
-  tenant: nvidia
-  dc: wd5
-  site: NVIDIAExternalCareerSite
+- name: OceanX
+  ats: greenhouse
+  token: oceanx
 - name: Octaura
   ats: greenhouse
   token: octaura
@@ -433,11 +518,6 @@
 - name: ParetoHealth
   ats: greenhouse
   token: paretocaptiveservicesllc
-- name: Parsons
-  ats: workday
-  tenant: parsons
-  dc: wd5
-  site: search
 - name: Parspec
   ats: ashby
   token: parspec
@@ -555,11 +635,11 @@
 - name: Shield AI
   ats: ashby
   token: shield
-- name: SIDEARM Sports
+- name: Sierra Space
   ats: workday
-  tenant: learfield
-  dc: wd5
-  site: SIDEARM
+  tenant: sierraspace
+  dc: wd1
+  site: Sierra_Space_External_Career_Site
 - name: Silna Health
   ats: ashby
   token: silnahealth.com
@@ -609,11 +689,6 @@
   tenant: nc
   dc: wd108
   site: NC_Careers
-- name: State Street
-  ats: workday
-  tenant: statestreet
-  dc: wd1
-  site: Global
 - name: Strada Education Foundation
   ats: lever
   token: stradaeducation
@@ -623,9 +698,19 @@
 - name: Stripe
   ats: greenhouse
   token: stripe
+- name: Sun Life
+  ats: workday
+  tenant: sunlife
+  dc: wd3
+  site: Campus
 - name: Sygaldry Technologies
   ats: ashby
   token: sygaldry-technologies
+- name: Symbotic
+  ats: workday
+  tenant: symbotic
+  dc: wd504
+  site: Symbotic
 - name: Syntax
   ats: lever
   token: syntax
@@ -671,6 +756,11 @@
   tenant: theclearinghouse
   dc: wd108
   site: TheClearingHouse
+- name: The Hartford
+  ats: workday
+  tenant: thehartford
+  dc: wd5
+  site: Careers_External
 - name: The Wonderful Company
   ats: smartrecruiters
   token: TheWonderfulCompany
@@ -693,23 +783,31 @@
   tenant: tp
   dc: wd107
   site: TP-ICAP
-- name: Trinzic
-  ats: workday
-  tenant: trinzic
-  dc: wd115
-  site: Trinzic_Careers
 - name: Trustpilot
   ats: greenhouse
   token: trustpilot
+- name: TTM Technologies
+  ats: workday
+  tenant: ttmtech
+  dc: wd5
+  site: jobs
 - name: Twilio
   ats: greenhouse
   token: twilio
+- name: United Parcel Service
+  ats: workday
+  tenant: hcmportal
+  dc: wd5
+  site: Search
 - name: USAFacts
   ats: greenhouse
   token: usafacts
 - name: Vanta
   ats: ashby
   token: vanta
+- name: Veeva Systems
+  ats: lever
+  token: veeva
 - name: VELCO
   ats: workday
   tenant: velco
@@ -724,16 +822,6 @@
 - name: Verkada
   ats: greenhouse
   token: verkada
-- name: Vertex Pharmaceuticals
-  ats: workday
-  tenant: vrtx
-  dc: wd501
-  site: vertex_careers
-- name: Vertex Pharmaceuticals
-  ats: workday
-  tenant: vrtx
-  dc: wd501
-  site: vertex_intern
 - name: Virginia Green
   ats: lever
   token: virginiagreen
