@@ -50,11 +50,6 @@
 - name: Apex Clean Energy
   ats: smartrecruiters
   token: ApexCleanEnergy
-- name: Arkansas Blue Cross
-  ats: workday
-  tenant: arkbluecross
-  dc: wd1
-  site: abcbs_external_careers
 - name: Asana
   ats: greenhouse
   token: asana
@@ -76,16 +71,11 @@
 - name: Bandwidth
   ats: greenhouse
   token: bandwidth
-- name: Bank of Montreal
+- name: Barr
   ats: workday
-  tenant: bmo
-  dc: wd3
-  site: External
-- name: Bank of Montreal
-  ats: workday
-  tenant: bmo
-  dc: wd3
-  site: Campus
+  tenant: barr
+  dc: wd1
+  site: barrcareers
 - name: Basecamp Research
   ats: ashby
   token: basecamp-research
@@ -115,11 +105,6 @@
   tenant: boseallaboutme
   dc: wd503
   site: Bose_Careers
-- name: Boston Dynamics
-  ats: workday
-  tenant: bostondynamics
-  dc: wd1
-  site: Boston_Dynamics
 - name: Brex
   ats: greenhouse
   token: brex
@@ -128,21 +113,11 @@
   tenant: brooklynpubliclibrary
   dc: wd12
   site: BPL
-- name: CACI
-  ats: workday
-  tenant: caci
-  dc: wd1
-  site: external
 - name: Capital One
   ats: workday
   tenant: capitalone
   dc: wd12
   site: Capital_One
-- name: CareSource
-  ats: workday
-  tenant: caresource
-  dc: wd1
-  site: caresource
 - name: Carnegie Mellon University
   ats: workday
   tenant: cmu
@@ -153,6 +128,11 @@
   tenant: cmu
   dc: wd115
   site: SEI
+- name: Caterpillar
+  ats: workday
+  tenant: cat
+  dc: wd5
+  site: CaterpillarCareers
 - name: Chime
   ats: greenhouse
   token: chime
@@ -174,11 +154,11 @@
 - name: Cologix
   ats: lever
   token: cologix
-- name: Conning
+- name: Cooper Standard
   ats: workday
-  tenant: conning
-  dc: wd503
-  site: conningcareers
+  tenant: cooperstandard
+  dc: wd1
+  site: CooperStandard
 - name: Crusoe
   ats: ashby
   token: crusoe
@@ -250,11 +230,6 @@
 - name: Endeavour
   ats: greenhouse
   token: summer_intern_program
-- name: Energy Transfer Partners
-  ats: workday
-  tenant: energytransfer
-  dc: wd503
-  site: ET
 - name: ENFOS
   ats: greenhouse
   token: enfos
@@ -264,11 +239,6 @@
 - name: Enova
   ats: greenhouse
   token: enova
-- name: Ensign-Bickford Industries
-  ats: workday
-  tenant: ebi
-  dc: wd5
-  site: ebicareers
 - name: EP Wealth Advisors
   ats: lever
   token: epwealth
@@ -278,11 +248,6 @@
 - name: Etched
   ats: ashby
   token: etched
-- name: Eversource Energy
-  ats: workday
-  tenant: eversource
-  dc: wd1
-  site: ExternalSite
 - name: Expedia Group
   ats: workday
   tenant: expedia
@@ -305,27 +270,22 @@
   tenant: fireflyspace
   dc: wd115
   site: firefly
-- name: First Financial Bank
-  ats: workday
-  tenant: bankatfirst
-  dc: wd1
-  site: ffb
 - name: First Resonance
   ats: ashby
   token: first-resonance
 - name: Forward Networks
   ats: greenhouse
   token: forwardnetworks
-- name: Freddie Mac
+- name: GE Vernova
   ats: workday
-  tenant: freddiemac
+  tenant: gevernova
   dc: wd5
-  site: External
-- name: General Motors
+  site: only_confidential_executive_recruiting
+- name: GE Vernova
   ats: workday
-  tenant: generalmotors
+  tenant: gevernova
   dc: wd5
-  site: Careers_GM
+  site: vernova_externalsite
 - name: Genius Sports
   ats: greenhouse
   token: geniussports
@@ -377,11 +337,11 @@
 - name: ICONIQ Capital
   ats: greenhouse
   token: iconiqhandshake
-- name: Illinois Tool Works
+- name: iHeartMedia
   ats: workday
-  tenant: itw
+  tenant: iheartmedia
   dc: wd5
-  site: external
+  site: External_iHM
 - name: Illumio
   ats: ashby
   token: illumio
@@ -394,29 +354,9 @@
 - name: Intuitive Surgical
   ats: smartrecruiters
   token: Intuitive
-- name: Invenergy
-  ats: workday
-  tenant: invenergyllc
-  dc: wd1
-  site: invenergycareers
-- name: Invesco
-  ats: workday
-  tenant: invesco
-  dc: wd1
-  site: IVZ
-- name: Invesco
-  ats: workday
-  tenant: invesco
-  dc: wd1
-  site: IVZearlycareers
 - name: Jomboy Media
   ats: greenhouse
   token: jomboymedia
-- name: Jones Lang LaSalle
-  ats: workday
-  tenant: jll
-  dc: wd1
-  site: jllcareers
 - name: Kepler Communications
   ats: lever
   token: kepler
@@ -508,11 +448,6 @@
 - name: Monzo
   ats: greenhouse
   token: monzo
-- name: Motorola Solutions
-  ats: workday
-  tenant: motorolasolutions
-  dc: wd5
-  site: Careers
 - name: Muon Space
   ats: greenhouse
   token: muonspace
@@ -536,19 +471,9 @@
 - name: Notion
   ats: ashby
   token: notion
-- name: NVIDIA
-  ats: workday
-  tenant: nvidia
-  dc: wd5
-  site: NVIDIAExternalCareerSite
 - name: OceanX
   ats: greenhouse
   token: oceanx
-- name: OCLC
-  ats: workday
-  tenant: oclc
-  dc: wd1
-  site: OCLC_Careers
 - name: Octaura
   ats: greenhouse
   token: octaura
@@ -608,11 +533,16 @@
 - name: Preference Model
   ats: ashby
   token: Preference-Model
-- name: Proofpoint
+- name: PricewaterhouseCoopers (PwC)
   ats: workday
-  tenant: proofpoint
+  tenant: pwc
+  dc: wd3
+  site: Global_Campus_Careers
+- name: QTS
+  ats: workday
+  tenant: qtsdatacenters
   dc: wd5
-  site: proofpointcareers
+  site: qts
 - name: Qube Research & Technologies
   ats: greenhouse
   token: quberesearchandtechnologies
@@ -646,11 +576,6 @@
 - name: Resultant
   ats: smartrecruiters
   token: Resultant
-- name: Rio Tinto
-  ats: workday
-  tenant: riotinto
-  dc: wd3
-  site: riotinto_careers
 - name: Rivet Industries
   ats: ashby
   token: rivet
@@ -666,11 +591,6 @@
 - name: Rocket Lab Corporation
   ats: greenhouse
   token: rocketlab
-- name: Ruan
-  ats: workday
-  tenant: ruan
-  dc: wd5
-  site: ruan_careers
 - name: Salesforce
   ats: workday
   tenant: salesforce
@@ -723,11 +643,6 @@
 - name: Smartsheet
   ats: greenhouse
   token: smartsheetur
-- name: Snap
-  ats: workday
-  tenant: snapchat
-  dc: wd1
-  site: sourced
 - name: SOCOTEC UK & Ireland
   ats: smartrecruiters
   token: SOCOTECUKIreland
@@ -765,9 +680,6 @@
 - name: Strada Education Foundation
   ats: lever
   token: stradaeducation
-- name: Stratolaunch
-  ats: greenhouse
-  token: stratolaunch
 - name: Stripe
   ats: greenhouse
   token: stripe
@@ -789,6 +701,11 @@
 - name: Take Two
   ats: greenhouse
   token: t2earlycareers
+- name: Takeda
+  ats: workday
+  tenant: takeda
+  dc: wd502
+  site: external
 - name: Tanium
   ats: greenhouse
   token: tanium
@@ -825,11 +742,6 @@
 - name: The Wonderful Company
   ats: smartrecruiters
   token: TheWonderfulCompany
-- name: Thornton Tomasetti
-  ats: workday
-  tenant: tt
-  dc: wd503
-  site: thorntontomasetti
 - name: Tide
   ats: greenhouse
   token: tide
@@ -855,14 +767,14 @@
 - name: Twilio
   ats: greenhouse
   token: twilio
+- name: United Parcel Service
+  ats: workday
+  tenant: hcmportal
+  dc: wd5
+  site: Search
 - name: USAFacts
   ats: greenhouse
   token: usafacts
-- name: Vanderbilt Mortgage and Finance
-  ats: workday
-  tenant: claytonhomes
-  dc: wd1
-  site: Vanderbilt
 - name: Vanta
   ats: ashby
   token: vanta
