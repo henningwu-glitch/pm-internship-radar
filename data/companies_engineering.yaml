@@ -7,9 +7,20 @@
 - name: Bosch
   ats: smartrecruiters
   token: BoschGroup
+- name: Cirrus Logic
+  ats: greenhouse
+  token: cirruslogic
 - name: Crux Product Design
   ats: teamtailor
   domain: cruxproductdesign.teamtailor.com
+- name: Diageo
+  ats: workday
+  tenant: diageo
+  dc: wd3
+  site: Diageo_Careers
+- name: Graphcore
+  ats: greenhouse
+  token: graphcore
 - name: Turner & Townsend
   ats: smartrecruiters
   token: TurnerTownsend
